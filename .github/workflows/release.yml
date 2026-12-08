@@ -1,0 +1,57 @@
+# Cada push a main compila la app y publica un release nuevo con OptiPC.apk.
+# Enlace estable de descarga:
+#   https://github.com/<usuario>/<repo>/releases/latest/download/OptiPC.apk
+name: Release automático
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write   # necesario para crear el release
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+
+      # local.properties no se sube a git. Si guardas ML_CLIENT_ID y ML_CLIENT_SECRET
+      # como "Secrets" del repo, el APK incluye precios en vivo; si no, usa el catálogo local.
+      - name: Crear local.properties
+        env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+        run: |
+          echo "ML_CLIENT_ID=${ML_CLIENT_ID}" >> local.properties
+          echo "ML_CLIENT_SECRET=${ML_CLIENT_SECRET}" >> local.properties
+
+      - name: Permiso de ejecución para gradlew
+        run: chmod +x gradlew
+
+      - name: Pruebas unitarias
+        run: ./gradlew testDebugUnitTest --no-daemon
+
+      - name: Compilar APK
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Renombrar a OptiPC.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk OptiPC.apk
+
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v0.1.${{ github.run_number }}"
+          gh release create "$TAG" OptiPC.apk \
+            --title "OptiPC $TAG" \
+            --notes "Compilación automática del commit ${GITHUB_SHA::7}." \
+            --latest
