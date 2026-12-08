@@ -101,5 +101,3 @@ Más detalle de los precios en vivo en [`README_RECOMENDACIONES.md`](README_RECO
 O en Android Studio: **Build → Build APK(s)**.
 
 **Release automático:** cada `push` a `main` ejecuta `.github/workflows/release.yml`, que corre las pruebas, compila y publica un release nuevo con `OptiPC.apk`. Para precios en vivo en el APK, agrega `ML_CLIENT_ID` y `ML_CLIENT_SECRET` en *Settings → Secrets and variables → Actions*.
-
-⚠️ Las credenciales se compilan dentro del APK; está bien para un proyecto escolar, pero en producción deben vivir en un backend.
