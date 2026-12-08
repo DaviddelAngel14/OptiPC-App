@@ -1,0 +1,4 @@
+<resources>
+    <!-- Fondo del icono de la app (color de fondo de la paleta OptiPC). -->
+    <color name="ic_launcher_background">#080D1A</color>
+</resources>

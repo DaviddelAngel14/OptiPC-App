@@ -1,0 +1,4 @@
+<resources>
+    <!-- Nombre que aparece debajo del icono de la app. -->
+    <string name="app_name">OptiPC</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <!-- Tema base del sistema sin barra de título. El fondo oscuro evita un destello
+         blanco mientras la app termina de abrir. -->
+    <style name="Theme.OptiPC" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#080D1A</item>
+    </style>
+</resources>
