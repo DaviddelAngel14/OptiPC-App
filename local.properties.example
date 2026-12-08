@@ -1,0 +1,4 @@
+# Copia este archivo como "local.properties" (en esta misma carpeta) y llena tus datos.
+# Registra una app gratis en https://developers.mercadolibre.com.mx para obtenerlos.
+ML_CLIENT_ID=
+ML_CLIENT_SECRET=
