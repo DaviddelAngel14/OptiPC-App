@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="Logo de OptiPC" width="160"></p>
+
 # OptiPC
 
 App Android nativa (Kotlin) que ayuda a elegir la mejor laptop o PC de escritorio según tu presupuesto y para qué la vas a usar. Contestas una encuesta corta y la app te muestra las 3 mejores opciones con precios reales.
@@ -65,6 +67,15 @@ Estética elegante y tecnológica, con fondo oscuro y los siguientes colores:
 
 4. **Resultados:** top 3, con detalle, comparador y favoritos guardados en el dispositivo.
 5. Si no hay internet o credenciales, usa solo el catálogo local y lo avisa en pantalla.
+
+## Capturas de pantalla
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <img src="docs/imagenes/imagen1.png" width="180"> | <img src="docs/imagenes/imagen2.png" width="180"> | <img src="docs/imagenes/imagen3.png" width="180"> | <img src="docs/imagenes/imagen4.png" width="180"> |
+| 1. Inicio | 2. Presupuesto | 3. Uso de la computadora | 4. Laptop o escritorio |
+| <img src="docs/imagenes/imagen5.png" width="180"> | <img src="docs/imagenes/imagen6.png" width="180"> | <img src="docs/imagenes/imagen7.png" width="180"> | <img src="docs/imagenes/imagen8.png" width="180"> |
+| 5. Recomendaciones | 6. Mis favoritos | 7. Comparando equipos | 8. Comparación |
 
 ## Stack tecnológico
 
