@@ -16,10 +16,10 @@ Comprar una computadora es difícil si no sabes de especificaciones: procesador,
 
 | Plataforma | Enlace |
 |---|---|
-| Android 8.0+ | [`OptiPC.apk`](https://github.com/DaviddelAngel14/mi-app/releases/latest/download/OptiPC.apk) |
+| Android 8.0+ | [`OptiPC.apk`](https://github.com/DaviddelAngel14/OptiPC-App/releases/latest/download/OptiPC.apk) |
 
 Enlace directo:
-`https://github.com/DaviddelAngel14/mi-app/releases/latest/download/OptiPC.apk`
+`https://github.com/DaviddelAngel14/OptiPC-App/releases/latest/download/OptiPC.apk`
 
 > La app es **solo Android (nativa)**, por eso no hay versión `.ipa`.
 
@@ -45,7 +45,7 @@ Estética elegante y tecnológica, con fondo oscuro y los siguientes colores:
 ## Cómo instalarla
 
 **Android**
-1. Descarga `OptiPC.apk` desde la sección [Releases](https://github.com/DaviddelAngel14/mi-app/releases/latest).
+1. Descarga `OptiPC.apk` desde la sección [Releases](https://github.com/DaviddelAngel14/OptiPC-App/releases/latest).
 2. Ábrelo en el teléfono y permite "Instalar apps de origen desconocido" si lo pide.
 3. Abre OptiPC.
 
@@ -89,8 +89,8 @@ Estética elegante y tecnológica, con fondo oscuro y los siguientes colores:
 ## Cómo desarrollar
 
 ```bash
-git clone https://github.com/DaviddelAngel14/mi-app.git
-cd mi-app
+git clone https://github.com/DaviddelAngel14/OptiPC-App.git
+cd OptiPC-App
 cp local.properties.example local.properties   # llena ML_CLIENT_ID y ML_CLIENT_SECRET (opcional)
 ```
 
